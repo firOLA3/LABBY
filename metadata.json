@@ -1,0 +1,6 @@
+{
+  "name": "Kinetic Lab",
+  "description": "The Ultimate Science Adventure! A high-energy, educational science game for children with interactive physics and chemistry simulations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

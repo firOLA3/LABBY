@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Nunito Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Rubik", sans-serif;
+  --font-body: "Nunito Sans", sans-serif;
+
+  --color-brand-yellow: #ffe600;
+  --color-brand-yellow-dark: #dec800;
+  --color-brand-coral: #ff4757;
+  --color-brand-red: #b9082c;
+  --color-brand-red-dark: #410008;
+  --color-brand-blue: #1e90ff;
+  --color-brand-blue-dark: #005faf;
+  --color-brand-green: #2ed573;
+  --color-brand-purple: #5352ed;
+  --color-brand-dark: #1e1c10;
+  --color-brand-dark-alt: #333123;
+  --color-brand-surface: #fff9e9;
+  --color-brand-surface-high: #eee8d4;
+}
+
+/* Custom Animations for Arcade Feel */
+@keyframes float-slow {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-20px) rotate(8deg); }
+}
+@keyframes float-fast {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-15px) rotate(-12deg); }
+}
+@keyframes float-medium {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-25px) scale(1.05); }
+}
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(185, 8, 44, 0.45), 0 8px 0 0 #410008; }
+  50% { box-shadow: 0 0 24px 12px rgba(185, 8, 44, 0.25), 0 8px 0 0 #410008; }
+}
+@keyframes subtle-pattern-move {
+  0% { background-position: 0 0; }
+  100% { background-position: 100px 100px; }
+}
+
+.animate-float-slow {
+  animation: float-slow 5s ease-in-out infinite;
+}
+.animate-float-fast {
+  animation: float-fast 3s ease-in-out infinite;
+}
+.animate-float-medium {
+  animation: float-medium 4s ease-in-out infinite;
+}
+.animate-pulse-glow {
+  animation: pulse-glow 2s infinite;
+}
+
+.bg-pattern {
+  background-image: radial-gradient(circle, #dec800 2px, transparent 2.5px);
+  background-size: 32px 32px;
+  animation: subtle-pattern-move 30s linear infinite;
+}
+
+/* Custom styled scrollbars for lab feel */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #eee8d4;
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #5352ed;
+  border: 2px solid #eee8d4;
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b9082c;
+}
